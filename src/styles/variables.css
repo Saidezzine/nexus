@@ -1,0 +1,13 @@
+:root {
+  --bg: #0b1220;
+  --surface: #131c2e;
+  --surface-2: #1b2740;
+  --text: #e8eefc;
+  --muted: #93a0bd;
+  --calm: #2ecc71;
+  --tight: #f5a623;
+  --critical: #ef4444;
+  --accent: #5b8def;
+  --radius: 14px;
+  --nav-h: 64px;
+}
